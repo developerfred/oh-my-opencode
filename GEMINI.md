@@ -1,28 +1,28 @@
 # GEMINI.md
 
-Este documento descreve o uso de agentes no contexto do projeto **Oh My Opencode**. O foco principal é a automação de tarefas de engenharia de software através de agentes inteligentes.
+This document describes the use of agents within the **Oh My Opencode** project. The primary focus is on automating software engineering tasks through intelligent agents.
 
 ## OmO GitHub Agent
 
-Um agente chave desenvolvido neste projeto é o **OmO GitHub Agent**. Sua finalidade é automatizar a criação de Pull Requests (PRs) diretamente de comentários em issues do GitHub. Isso é feito através de uma menção e comandos específicos, permitindo que os usuários solicitem a criação de PRs sem sair do fluxo do GitHub.
+A key agent developed in this project is the **OmO GitHub Agent**. Its purpose is to automate the creation of Pull Requests (PRs) directly from comments on GitHub issues. This is achieved through a mention and specific commands, allowing users to request PR creation without leaving the GitHub workflow.
 
-**Funcionalidades Principais:**
+**Key Features:**
 
-*   **Criação de PRs a partir de comentários:** Detecta menções e comandos como `@om-bot create-pr <branch-origem> <branch-destino> "<título do PR>"`.
-*   **Feedback automatizado:** Fornece feedback sobre o sucesso ou falha da criação do PR diretamente no comentário original.
-*   **Integração com GitHub Actions:** Utiliza CI/CD para garantir a qualidade e a implantação do agente.
+*   **PR Creation from Comments:** Detects mentions and commands like `@om-bot create-pr <source-branch> <target-branch> "<PR title>"`.
+*   **Automated Feedback:** Provides feedback on the success or failure of PR creation directly in the original comment.
+*   **GitHub Actions Integration:** Utilizes CI/CD to ensure the agent's quality and deployment.
 
-## Arquitetura e Tecnologias
+## Architecture and Technologies
 
-O OmO GitHub Agent é construído sobre Node.js, utilizando:
+The OmO GitHub Agent is built on Node.js, utilizing:
 
-*   **Probot:** Um framework para construir aplicativos GitHub.
-*   **Octokit:** Para interagir com a API do GitHub.
-*   **Express:** Para criar um servidor web que recebe webhooks.
-*   **TypeScript:** Para garantir a segurança de tipos e facilitar o desenvolvimento.
+*   **Probot:** A framework for building GitHub Apps.
+*   **Octokit:** For interacting with the GitHub API.
+*   **Express:** For creating a web server that receives webhooks.
+*   **TypeScript:** To ensure type safety and facilitate development.
 
-## Próximos Passos
+## Next Steps
 
-*   Configurar o ambiente de desenvolvimento e produção do agente.
-*   Implementar testes automatizados para garantir a robustez do agente.
-*   Expandir a funcionalidade para suportar outros tipos de automação e agentes.
+*   Configure the agent's development and production environment.
+*   Implement automated tests to ensure agent robustness.
+*   Expand functionality to support other automation types and agents.
