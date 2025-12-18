@@ -7,6 +7,9 @@ import { exploreAgent } from "./explore"
 import { frontendUiUxEngineerAgent } from "./frontend-ui-ux-engineer"
 import { documentWriterAgent } from "./document-writer"
 import { multimodalLookerAgent } from "./multimodal-looker"
+import { githubPrReviewerAgent } from "./github-pr-reviewer"
+import { githubIssueManagerAgent } from "./github-issue-manager"
+import { githubReleaseManagerAgent } from "./github-release-manager"
 import { deepMerge } from "../shared"
 
 const allBuiltinAgents: Record<BuiltinAgentName, AgentConfig> = {
@@ -17,6 +20,9 @@ const allBuiltinAgents: Record<BuiltinAgentName, AgentConfig> = {
   "frontend-ui-ux-engineer": frontendUiUxEngineerAgent,
   "document-writer": documentWriterAgent,
   "multimodal-looker": multimodalLookerAgent,
+  "github-pr-reviewer": githubPrReviewerAgent,
+  "github-issue-manager": githubIssueManagerAgent,
+  "github-release-manager": githubReleaseManagerAgent,
 }
 
 export function createEnvContext(directory: string): string {

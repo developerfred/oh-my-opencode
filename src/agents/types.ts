@@ -8,6 +8,9 @@ export type BuiltinAgentName =
   | "frontend-ui-ux-engineer"
   | "document-writer"
   | "multimodal-looker"
+  | "github-pr-reviewer"
+  | "github-issue-manager"
+  | "github-release-manager"
 
 export type OverridableAgentName =
   | "build"
