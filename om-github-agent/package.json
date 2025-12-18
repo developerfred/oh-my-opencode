@@ -4,8 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "ts-node index.ts"
+    "test": "bun run jest --config jest.config.js",
+    "start": "bun run ts-node index.ts",
+    "build": "bun run tsc"
   },
   "keywords": [],
   "author": "",
@@ -21,6 +22,8 @@
     "@types/express": "^5.0.6",
     "@types/node": "^25.0.3",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "pino": "^9.0.0",
+    "pino-pretty": "^8.0.0"
   }
 }

@@ -14,7 +14,7 @@ A key agent developed in this project is the **OmO GitHub Agent**. Its purpose i
 
 ## Architecture and Technologies
 
-The OmO GitHub Agent is built on Node.js, utilizing:
+The OmO GitHub Agent is built using **Bun** as the runtime and package manager, leveraging:
 
 *   **Probot:** A framework for building GitHub Apps.
 *   **Octokit:** For interacting with the GitHub API.

@@ -1,0 +1,33 @@
+name: CI for OmO GitHub Agent
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Set up Bun
+      uses: oven-sh/setup-bun@v1
+      with:
+        bun-version: 'latest'
+
+    - name: Install dependencies
+      run: bun install
+
+    - name: Build with TypeScript
+      run: bun run build
+
+    # Add linting step here if ESLint or other linters are configured
+    # - name: Lint
+    #   run: bun run lint
+
+    # Add testing step here if tests are implemented
+    # - name: Test
+    #   run: bun test
